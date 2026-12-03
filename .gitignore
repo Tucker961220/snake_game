@@ -1,0 +1,15 @@
+# Visual Studio Code 設定
+.vscode/
+
+# Windows 執行檔
+*.exe
+
+# 編譯產生的物件檔和除錯檔
+*.o
+*.obj
+*.dll
+*.pdb
+
+# 建置輸出資料夾（若專案有使用）
+build/
+bin/
